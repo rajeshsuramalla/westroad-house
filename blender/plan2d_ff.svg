@@ -30,7 +30,6 @@
 <polygon points="299.9,70.3 299.9,112.6 242.6,112.6 242.6,70.3" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="102.4,161.4 102.4,119.1 159.7,119.1 159.7,161.4" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="299.9,119.1 299.9,161.4 242.6,161.4 242.6,119.1" fill="none" stroke="#d3dae0" stroke-width="1"/>
-<polygon points="323.1,595.3 140.2,595.3 140.2,590.3 323.1,590.3" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="29.5,251.5 29.5,114.3 34.5,114.3 34.5,251.5" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="155.4,4.1 307.9,4.1 307.9,9.1 155.4,9.1" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="345.5,243.8 345.5,167.6 350.5,167.6 350.5,243.8" fill="#eef1f4" stroke="#7d8a96" stroke-width="1"/>
@@ -47,7 +46,7 @@
 <polygon points="676.1,145.7 700.6,145.7 700.6,168.2 676.1,168.2" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="45.7,790.0 187.2,790.0 187.2,795.0 45.7,795.0" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="187.4,790.0 328.9,790.0 328.9,795.0 187.4,795.0" fill="none" stroke="#d3dae0" stroke-width="1"/>
-<polygon points="158.8,684.1 231.3,684.1 231.3,760.7 158.8,760.7" fill="none" stroke="#d3dae0" stroke-width="1"/>
+<polygon points="12.5,699.3 85.0,699.3 85.0,775.9 12.5,775.9" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="729.5,-105.8 734.1,-105.8 734.1,77.0 729.5,77.0" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="337.7,335.3 342.3,335.3 342.3,518.2 337.7,518.2" fill="none" stroke="#d3dae0" stroke-width="1"/>
 <polygon points="301.1,342.9 337.7,342.9 337.7,510.5 301.1,510.5" fill="#eef1f4" stroke="#7d8a96" stroke-width="1"/>
@@ -96,10 +95,15 @@
 <polygon points="0.0,792.5 0.0,830.6 22.9,830.6 22.9,792.5" fill="#2b2f35"/>
 <polygon points="328.9,830.6 367.0,830.6 367.0,792.5 328.9,792.5" fill="#2b2f35"/>
 <polygon points="734.1,792.5 734.1,830.6 756.9,830.6 756.9,792.5" fill="#2b2f35"/>
-<polygon points="23.9,597.8 145.8,597.8 145.8,629.0 23.9,629.0" fill="#fff"/>
-<line x1="23.9" y1="628.0" x2="23.9" y2="749.9" stroke="#a0522d" stroke-width="2.5"/>
-<path d="M23.9,749.9 A121.9,121.9 0 0 1 145.8,628.0" fill="none" stroke="#a0522d" stroke-width="1" stroke-dasharray="5 4"/>
-<text x="84.9" y="584.8" font-size="11" fill="#555" text-anchor="middle" transform="rotate(0 84.9 584.8)">4'-0"</text>
+<polygon points="23.9,597.9 145.8,597.9 145.8,628.9 23.9,628.9" fill="#fff"/>
+<line x1="23.9" y1="627.9" x2="23.9" y2="749.8" stroke="#a0522d" stroke-width="2.5"/>
+<path d="M23.9,749.8 A121.9,121.9 0 0 1 145.8,627.9" fill="none" stroke="#a0522d" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="84.9" y="584.9" font-size="11" fill="#555" text-anchor="middle" transform="rotate(0 84.9 584.9)">4'-0"</text>
+<polygon points="163.1,597.9 300.2,597.9 300.2,628.9 163.1,628.9" fill="#fff"/>
+<line x1="163.1" y1="598.9" x2="300.2" y2="598.9" stroke="#2f7fb5" stroke-width="1.6"/>
+<line x1="163.1" y1="613.4" x2="300.2" y2="613.4" stroke="#2f7fb5" stroke-width="1.6"/>
+<line x1="163.1" y1="627.9" x2="300.2" y2="627.9" stroke="#2f7fb5" stroke-width="1.6"/>
+<text x="231.7" y="584.9" font-size="11" fill="#555" text-anchor="middle" transform="rotate(0 231.7 584.9)">4'-6"</text>
 <polygon points="356.2,662.9 356.2,754.4 339.7,754.4 339.7,662.9" fill="#fff"/>
 <text x="369.2" y="708.7" font-size="11" fill="#555" text-anchor="middle" transform="rotate(90 369.2 708.7)">3'-0"</text>
 <polygon points="23.9,-37.1 115.4,-37.1 115.4,9.1 23.9,9.1" fill="#fff"/>
@@ -114,11 +118,6 @@
 <line x1="370.5" y1="283.5" x2="370.5" y2="374.9" stroke="#a0522d" stroke-width="2.5"/>
 <path d="M370.5,374.9 A91.4,91.4 0 0 1 462.0,283.5" fill="none" stroke="#a0522d" stroke-width="1" stroke-dasharray="5 4"/>
 <text x="416.2" y="247.4" font-size="11" fill="#555" text-anchor="middle" transform="rotate(0 416.2 247.4)">3'-0"</text>
-<polygon points="163.1,596.9 300.2,596.9 300.2,630.0 163.1,630.0" fill="#fff"/>
-<line x1="163.1" y1="597.9" x2="300.2" y2="597.9" stroke="#2f7fb5" stroke-width="1.6"/>
-<line x1="163.1" y1="613.4" x2="300.2" y2="613.4" stroke="#2f7fb5" stroke-width="1.6"/>
-<line x1="163.1" y1="629.0" x2="300.2" y2="629.0" stroke="#2f7fb5" stroke-width="1.6"/>
-<text x="231.7" y="583.9" font-size="11" fill="#555" text-anchor="middle" transform="rotate(0 231.7 583.9)">4'-6"</text>
 <polygon points="170.7,-30.5 292.6,-30.5 292.6,2.6 170.7,2.6" fill="#fff"/>
 <line x1="170.7" y1="-29.5" x2="292.6" y2="-29.5" stroke="#2f7fb5" stroke-width="1.6"/>
 <line x1="170.7" y1="-14.0" x2="292.6" y2="-14.0" stroke="#2f7fb5" stroke-width="1.6"/>
